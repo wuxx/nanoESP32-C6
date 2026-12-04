@@ -9,7 +9,7 @@ nanoESP32-C6
 
 # nanoESP32-C6 Introduce
 nanoESP32-C6 is ESP32-C6 dev board made by MuseLab, base on ESP32-C6 Modules manufactured by Expressif, with on-board usb-to-serial, TYPE-C, RGB LED, and the dual-USB include usb-to-serial and the USB ESP32-C6 itself, more convenient for development and test.  
-![nanoESP32-C6](https://github.com/wuxx/nanoesp32-c6/blob/master/doc/nanoESP32-C6.jpg)
+![nanoESP32-C6](./doc/nanoESP32-C6.jpg)
 
 # Chip Diagram
 
